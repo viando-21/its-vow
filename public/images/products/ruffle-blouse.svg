@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" fill="none">
+  <rect width="480" height="600" fill="#F4F1EB"/>
+  <!-- Ruffle blouse -->
+  <path d="M170 148 L120 198 L146 238 L176 212 L170 416 C170 426 178 434 188 434 L292 434 C302 434 310 426 310 416 L304 212 L334 238 L360 198 L310 148 L272 148 C262 172 218 172 208 148 Z" fill="#9CB9AD" stroke="#0F6B66" stroke-width="2.5"/>
+  <!-- Shoulder ruffles -->
+  <path d="M148 176 Q172 154 196 178" stroke="#FAF8F5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M284 178 Q308 154 332 176" stroke="#FAF8F5" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="240" cy="212" r="4" fill="#FAF8F5"/>
+  <circle cx="240" cy="248" r="4" fill="#FAF8F5"/>
+  <text x="240" y="540" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#59615D">ATASAN &amp; BLOUSE • RUFFLE</text>
+</svg>

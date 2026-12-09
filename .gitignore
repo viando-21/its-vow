@@ -6,6 +6,8 @@
 /storage/*.key
 /vendor
 .env
+.env.*
+!.env.example
 .env.backup
 .env.production
 .phpunit.result.cache
@@ -17,3 +19,7 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Kecualikan semua konfigurasi & skill Antigravity
+.agents/
+.agent/

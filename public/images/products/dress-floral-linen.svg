@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" fill="none">
+  <rect width="480" height="600" fill="#F4F1EB"/>
+  <path d="M240 108 C240 94 256 88 264 98 C270 106 260 118 248 126 L168 176 L312 176 L240 130" stroke="#7A6552" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M180 176 L156 218 L178 228 L194 202 L144 452 C142 464 152 474 164 474 L316 474 C328 474 338 464 336 452 L286 202 L302 228 L324 218 L300 176 L268 176 C260 192 220 192 212 176 Z" fill="#E5B7BB" stroke="#B67B81" stroke-width="2.5"/>
+  <path d="M184 252 Q240 264 296 252" stroke="#FAF8F5" stroke-width="2.5"/>
+  <!-- Subtle floral embroidery motif -->
+  <circle cx="215" cy="330" r="5" fill="#FAF8F5"/>
+  <circle cx="268" cy="366" r="5" fill="#FAF8F5"/>
+  <circle cx="204" cy="408" r="5" fill="#FAF8F5"/>
+  <circle cx="255" cy="422" r="4" fill="#0F6B66" fill-opacity="0.45"/>
+  <text x="240" y="540" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#59615D">DRESS ANAK • LINEN FLORAL</text>
+</svg>

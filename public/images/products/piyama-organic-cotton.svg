@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" fill="none">
+  <rect width="480" height="600" fill="#F4F1EB"/>
+  <!-- Long-sleeve pajama top -->
+  <path d="M174 114 L96 196 L122 222 L172 178 L172 296 L308 296 L308 178 L358 222 L384 196 L306 114 L270 114 L240 144 L210 114 Z" fill="#FFFFFF" stroke="#B4B8B4" stroke-width="2.5"/>
+  <line x1="240" y1="144" x2="240" y2="296" stroke="#D4D8D4" stroke-width="2"/>
+  <circle cx="240" cy="172" r="4" fill="#0F6B66"/>
+  <circle cx="240" cy="206" r="4" fill="#0F6B66"/>
+  <circle cx="240" cy="240" r="4" fill="#0F6B66"/>
+  <!-- Long pajama pants -->
+  <path d="M180 318 L300 318 L314 484 L256 484 L240 392 L224 484 L166 484 Z" fill="#9BB5AA" stroke="#0F6B66" stroke-width="2.5"/>
+  <text x="240" y="540" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#59615D">PIYAMA • ORGANIC COTTON</text>
+</svg>

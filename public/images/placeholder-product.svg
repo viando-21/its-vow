@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" fill="none">
+    <rect width="600" height="660" fill="#F6F1EA"/>
+    <circle cx="300" cy="300" r="180" fill="#EDE4D8" fill-opacity="0.6"/>
+    <!-- Kids garment silhouette / hanger -->
+    <path d="M300 210 C300 190, 320 180, 330 195 C340 210, 325 225, 310 235 L210 295 C195 305, 200 320, 220 320 L380 320 C400 320, 405 305, 390 295 L300 240" 
+          stroke="#8EAC90" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Dress / Outfit body -->
+    <path d="M250 320 L220 460 C215 480, 230 495, 250 495 L350 495 C370 495, 385 480, 380 460 L350 320 Z" 
+          fill="#E8B4B8" fill-opacity="0.85" stroke="#D79FA3" stroke-width="3"/>
+    <circle cx="300" cy="370" r="6" fill="#FFFFFF"/>
+    <circle cx="300" cy="410" r="6" fill="#FFFFFF"/>
+    <circle cx="300" cy="450" r="6" fill="#FFFFFF"/>
+    <!-- Text -->
+    <text x="300" y="555" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="18" fill="#557A5E" text-anchor="middle" letter-spacing="1">
+        IT'S VOW
+    </text>
+    <text x="300" y="580" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#737875" text-anchor="middle">
+        Little Looks, Big Love
+    </text>
+</svg>

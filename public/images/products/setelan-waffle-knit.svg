@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" fill="none">
+  <rect width="480" height="600" fill="#F4F1EB"/>
+  <!-- Top knit shirt -->
+  <path d="M174 126 L112 176 L138 224 L172 198 L172 308 L308 308 L308 198 L342 224 L368 176 L306 126 L272 126 C264 144 216 144 208 126 Z" fill="#E8DFD2" stroke="#A69987" stroke-width="2.5"/>
+  <!-- Waffle texture lines -->
+  <line x1="186" y1="176" x2="294" y2="176" stroke="#D1C5B4" stroke-width="1.5"/>
+  <line x1="186" y1="212" x2="294" y2="212" stroke="#D1C5B4" stroke-width="1.5"/>
+  <line x1="186" y1="248" x2="294" y2="248" stroke="#D1C5B4" stroke-width="1.5"/>
+  <!-- Matching shorts -->
+  <path d="M180 334 L300 334 L316 468 L252 468 L240 404 L228 468 L164 468 Z" fill="#D59583" stroke="#A66554" stroke-width="2.5"/>
+  <rect x="180" y="334" width="120" height="20" rx="4" fill="#C48270"/>
+  <text x="240" y="540" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#59615D">SETELAN CASUAL • WAFFLE KNIT</text>
+</svg>

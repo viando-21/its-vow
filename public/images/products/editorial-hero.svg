@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" fill="none">
+  <rect width="480" height="600" fill="#F2EFEA"/>
+  <rect x="36" y="36" width="408" height="528" rx="10" fill="#FAF8F5" stroke="#E2DDD5"/>
+  <!-- Wooden rail & hangers -->
+  <line x1="80" y1="120" x2="400" y2="120" stroke="#9D8369" stroke-width="6" stroke-linecap="round"/>
+  <!-- Hanger 1: Sage Dress -->
+  <path d="M160 120 L160 134 C160 140 154 144 148 148 L118 168 L202 168 L172 148 C166 144 160 140 160 134" stroke="#6E5A47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126 168 L108 328 C108 334 114 338 120 338 L200 338 C206 338 212 334 212 328 L194 168 Z" fill="#8BA89B" stroke="#0F6B66" stroke-width="2"/>
+  <path d="M134 220 Q160 228 186 220" stroke="#FAF8F5" stroke-width="2"/>
+  <!-- Hanger 2: Dusty Rose Cardigan/Top -->
+  <path d="M245 120 L245 134 C245 140 239 144 233 148 L203 168 L287 168 L257 148 C251 144 245 140 245 134" stroke="#6E5A47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M210 168 L190 250 L212 256 L218 205 L218 310 L272 310 L272 205 L278 256 L300 250 L280 168 Z" fill="#D8A7AA" stroke="#A66D72" stroke-width="2"/>
+  <line x1="245" y1="176" x2="245" y2="306" stroke="#FAF8F5" stroke-width="2"/>
+  <circle cx="245" cy="196" r="3.5" fill="#FAF8F5"/>
+  <circle cx="245" cy="224" r="3.5" fill="#FAF8F5"/>
+  <circle cx="245" cy="252" r="3.5" fill="#FAF8F5"/>
+  <!-- Hanger 3: Warm Linen Set -->
+  <path d="M332 120 L332 134 C332 140 326 144 320 148 L292 168 L372 168 L344 148 C338 144 332 140 332 134" stroke="#6E5A47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M300 168 L284 238 L302 244 L308 204 L308 292 L356 292 L356 204 L362 244 L380 238 L364 168 Z" fill="#E6DDD0" stroke="#9E9281" stroke-width="2"/>
+  <!-- Folded linen stack below -->
+  <rect x="130" y="388" width="220" height="32" rx="6" fill="#0F6B66"/>
+  <rect x="142" y="424" width="196" height="30" rx="6" fill="#DFD5C7" stroke="#BFB2A0"/>
+  <rect x="154" y="458" width="172" height="28" rx="6" fill="#E8C6C8" stroke="#C49A9D"/>
+  <text x="240" y="528" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" letter-spacing="2" fill="#59615D">FRENCH LINEN &amp; ORGANIC COTTON</text>
+</svg>

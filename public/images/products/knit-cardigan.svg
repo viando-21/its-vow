@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" fill="none">
+  <rect width="480" height="600" fill="#F4F1EB"/>
+  <!-- Knit cardigan -->
+  <path d="M168 136 L92 246 L124 270 L170 206 L170 432 L310 432 L310 206 L356 270 L388 246 L312 136 L274 136 L240 196 L206 136 Z" fill="#E8DFD2" stroke="#9C8E7C" stroke-width="2.5"/>
+  <line x1="240" y1="196" x2="240" y2="432" stroke="#9C8E7C" stroke-width="2.5"/>
+  <circle cx="240" cy="232" r="5" fill="#8C6D4F"/>
+  <circle cx="240" cy="280" r="5" fill="#8C6D4F"/>
+  <circle cx="240" cy="328" r="5" fill="#8C6D4F"/>
+  <circle cx="240" cy="376" r="5" fill="#8C6D4F"/>
+  <rect x="184" y="330" width="38" height="44" rx="4" fill="#DFD3C3" stroke="#B6A896"/>
+  <rect x="258" y="330" width="38" height="44" rx="4" fill="#DFD3C3" stroke="#B6A896"/>
+  <text x="240" y="540" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#59615D">OUTER &amp; CARDIGAN • KNIT</text>
+</svg>

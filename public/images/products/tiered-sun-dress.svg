@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" fill="none">
+  <rect width="480" height="600" fill="#F4F1EB"/>
+  <!-- Tiered sun dress -->
+  <line x1="194" y1="132" x2="194" y2="178" stroke="#9C8E7C" stroke-width="6" stroke-linecap="round"/>
+  <line x1="286" y1="132" x2="286" y2="178" stroke="#9C8E7C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M180 178 L300 178 L314 252 L166 252 Z" fill="#EDE4D8" stroke="#9C8E7C" stroke-width="2.5"/>
+  <path d="M166 252 L314 252 L334 352 L146 352 Z" fill="#E6DAC9" stroke="#9C8E7C" stroke-width="2.5"/>
+  <path d="M146 352 L334 352 L354 468 L126 468 Z" fill="#DFD1BC" stroke="#9C8E7C" stroke-width="2.5"/>
+  <text x="240" y="540" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#59615D">DRESS ANAK • TIERED POPLIN</text>
+</svg>
